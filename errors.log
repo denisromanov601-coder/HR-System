@@ -1,0 +1,66 @@
+2025-10-21 22:42:37,763 - hr_system - ERROR - Error updating candidate 2: CandidateValidator.validate_candidate_data() got an unexpected keyword argument 'salary_expectation'
+2025-10-21 22:43:33,732 - hr_system - ERROR - Error updating candidate 2: CandidateValidator.validate_candidate_data() got an unexpected keyword argument 'salary_expectation'
+2025-10-21 22:44:12,865 - hr_system - ERROR - Error updating candidate 2: CandidateValidator.validate_candidate_data() got an unexpected keyword argument 'salary_expectation'
+2025-10-21 22:48:48,378 - hr_system - ERROR - Error updating candidate 1: CandidateValidator.validate_candidate_data() got an unexpected keyword argument 'salary_expectation'
+2025-10-22 09:34:08,910 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 09:34:08,912 - hr_system - ERROR - Failed to save data
+2025-10-22 09:34:10,865 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 09:34:10,866 - hr_system - ERROR - Failed to save data
+2025-10-22 09:38:07,177 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 09:38:07,178 - hr_system - ERROR - Failed to save data
+2025-10-22 09:38:08,910 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 09:38:08,910 - hr_system - ERROR - Failed to save data
+2025-10-22 09:47:03,174 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 09:47:03,175 - hr_system - ERROR - Failed to save data
+2025-10-22 10:49:38,123 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 10:49:38,124 - hr_system - ERROR - Failed to save data
+2025-10-22 11:39:03,380 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 11:39:03,381 - hr_system - ERROR - Failed to save data
+2025-10-22 11:39:15,417 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 11:39:15,418 - hr_system - ERROR - Failed to save data
+2025-10-22 11:42:05,623 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 11:42:05,624 - hr_system - ERROR - Failed to save data
+2025-10-22 11:42:42,326 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 11:42:42,327 - hr_system - ERROR - Failed to save data
+2025-10-22 11:46:05,494 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 11:46:05,494 - hr_system - ERROR - Failed to save data
+2025-10-22 11:46:08,010 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 11:46:08,011 - hr_system - ERROR - Failed to save data
+2025-10-22 11:46:09,519 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 11:46:09,520 - hr_system - ERROR - Failed to save data
+2025-10-22 11:47:48,651 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 11:47:48,652 - hr_system - ERROR - Failed to save data
+2025-10-22 11:47:51,795 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 11:47:51,796 - hr_system - ERROR - Failed to save data
+2025-10-22 11:47:52,366 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 11:47:52,367 - hr_system - ERROR - Failed to save data
+2025-10-22 11:47:53,057 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 11:47:53,058 - hr_system - ERROR - Failed to save data
+2025-10-22 11:48:20,434 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 11:48:20,434 - hr_system - ERROR - Failed to save data
+2025-10-22 11:48:31,015 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 11:48:31,015 - hr_system - ERROR - Failed to save data
+2025-10-22 11:48:32,113 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 11:48:32,113 - hr_system - ERROR - Failed to save data
+2025-10-22 11:48:32,526 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 11:48:32,527 - hr_system - ERROR - Failed to save data
+2025-10-22 11:48:32,920 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 11:48:32,921 - hr_system - ERROR - Failed to save data
+2025-10-22 11:48:33,253 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 11:48:33,253 - hr_system - ERROR - Failed to save data
+2025-10-22 11:48:35,463 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 11:48:35,463 - hr_system - ERROR - Failed to save data
+2025-10-22 11:48:37,803 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 11:48:37,804 - hr_system - ERROR - Failed to save data
+2025-10-22 11:48:42,496 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 11:48:42,497 - hr_system - ERROR - Failed to save data
+2025-10-22 11:48:45,102 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 11:48:45,103 - hr_system - ERROR - Failed to save data
+2025-10-22 11:48:49,513 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 11:48:49,514 - hr_system - ERROR - Failed to save data
+2025-10-22 11:48:52,725 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 11:48:52,725 - hr_system - ERROR - Failed to save data
+2025-10-22 13:05:31,013 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 13:05:31,014 - hr_system - ERROR - Failed to save data
+2025-10-22 13:10:42,243 - hr_system - ERROR - Error saving data to candidates.json: [Errno 22] Invalid argument: 'candidates.json'
+2025-10-22 13:10:42,244 - hr_system - ERROR - Failed to save data
